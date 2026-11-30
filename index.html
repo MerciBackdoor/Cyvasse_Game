@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кайвасса</title>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<h1>⚔ КАЙВАССА ⚔</h1>
+<div class="sub">Игра 1 на 1 · P2P по коду</div>
+
+<div id="conn" class="card">
+ <div class="row"><button id="bh">Создать игру</button><span style="color:var(--mut)">или</span>
+  <input id="ci" maxlength="5" placeholder="КОД"><button id="bj" class="s">Войти</button></div>
+ <div id="hostbox" class="hide"><div>Отправьте код сопернику:</div><div class="code" id="code">…</div></div>
+ <div id="cs" class="info"></div>
+</div>
+
+<div id="hs" class="card hide"><h2 style="margin:0 0 10px;color:var(--gold)">Выберите дом</h2><div id="hl"></div><label class="tg"><input type="checkbox" id="mt" checked> Показывать девизы</label>
+  <div class="row"><button id="hc">Подтвердить</button></div><div id="hi" class="info"></div></div>
+
+<div id="wrap" class="hide">
+ <div id="board"></div>
+ <div id="side">
+ <div class="sub" id="cname"></div>
+ <div id="status"></div>
+ <div class="info" id="info"></div>
+ <div id="pal" class="row" style="justify-content:center"></div>
+ <div class="row" style="justify-content:center"><button id="rd" class="hide">✔ Готов</button><button id="nw" class="s hide">Новая партия</button></div>
+ <div class="legend">🧑‍🌾 Ополченец · 🔱 Копейщик · 🏹 Арбалетчик · 🐎 Лёгкая конница · 🐴 Тяжёлая конница · 🐘 Слон<br>🪨 Катапульта · 🏗️ Требюше · 🐉 Дракон · 👑 Король<br>⛰️ горы (только дракон) · 💧 вода (остановка и пропуск хода) · 🌲 лес (−1 к ходу) · 🏰 крепость (спасает юнит один раз) · остальное — трава</div>
+ </div>
+</div>
+<div id="zs"><button id="zm" class="s" title="Уменьшить">A−</button><button id="zp" class="s" title="Увеличить">A+</button></div>
+<div id="tip" class="hide"></div>
+<script src="script.js"></script>
+</body></html>
